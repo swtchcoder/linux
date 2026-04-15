@@ -1,5 +1,8 @@
 limine/
 linux/
+toybox/
+oksh/
 
 iso/
+initramfs/
 linux.iso
